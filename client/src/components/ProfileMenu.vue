@@ -124,7 +124,8 @@ const handleLogout = () => {
   display: flex;
   align-items: center;
   gap: 0.625rem;
-  padding: 0.5rem 0.875rem;
+  /* Tighter vertical padding so the button matches the language switcher height in the 60px topbar */
+  padding: 0.25rem 0.75rem 0.25rem 0.25rem;
   background: white;
   border: 1px solid #e2e8f0;
   border-radius: 8px;
@@ -139,8 +140,8 @@ const handleLogout = () => {
 }
 
 .avatar {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
   color: white;
