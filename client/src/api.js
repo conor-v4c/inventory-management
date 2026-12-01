@@ -100,7 +100,26 @@ export const api = {
   },
 
   async getPurchaseOrderByBacklogItem(backlogItemId) {
-    const response = await axios.get(`${API_BASE_URL}/purchase-orders/${backlogItemId}`)
+    const response = await axios.get(`${API_BASE_URL}/backlog/${backlogItemId}/purchase-order`)
+    return response.data
+  },
+
+  // Omit budget to get the maximum recommendation (all items at full forecast)
+  async getRestockRecommendations(budget) {
+    const params = new URLSearchParams()
+    if (budget !== undefined && budget !== null) params.append('budget', budget)
+
+    const response = await axios.get(`${API_BASE_URL}/restock/recommendations?${params.toString()}`)
+    return response.data
+  },
+
+  async createRestockOrder(payload) {
+    const response = await axios.post(`${API_BASE_URL}/restock-orders`, payload)
+    return response.data
+  },
+
+  async getRestockOrders() {
+    const response = await axios.get(`${API_BASE_URL}/restock-orders`)
     return response.data
   }
 }

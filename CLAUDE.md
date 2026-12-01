@@ -24,6 +24,8 @@ Use the Task tool with these specialized subagents for appropriate tasks:
   - Exception: Local branches only - use `git checkout -b` instead of `mcp__github__create_branch`
 - **ALWAYS use Playwright MCP tools** (`mcp__playwright__*`) for browser testing
   - Test against: `http://localhost:3000` (frontend), `http://localhost:8001` (API)
+- **Setup**: servers are defined in `.mcp.json` (the only project MCP file Claude Code reads)
+  - `github` uses GitHub's hosted MCP server and authenticates with `GITHUB_PERSONAL_ACCESS_TOKEN`. Export a fine-grained PAT (contents, pull requests, issues) in your shell profile, never in this repo, then restart Claude Code and approve the project servers.
 
 ## Stack
 - **Frontend**: Vue 3 + Composition API + Vite (port 3000)

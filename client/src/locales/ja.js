@@ -6,8 +6,19 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
-    subtitle: '在庫管理システム'
+    subtitle: '在庫管理システム',
+    reports: 'レポート',
+    sections: {
+      overview: '概要',
+      operations: 'オペレーション',
+      analytics: '分析'
+    },
+    collapse: 'サイドバーを折りたたむ',
+    expand: 'サイドバーを展開',
+    openMenu: 'メニューを開く',
+    closeMenu: 'メニューを閉じる'
   },
 
   // Dashboard
@@ -126,6 +137,59 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    },
+    submitted: {
+      title: '発注済みの補充注文',
+      empty: '発注済みの補充注文はまだありません。',
+      loadError: '発注済み注文の読み込みに失敗しました',
+      leadTimeDays: '{days}日',
+      table: {
+        orderNumber: '注文番号',
+        items: '品目',
+        totalCost: '合計金額',
+        submittedDate: '発注日',
+        leadTime: 'リードタイム',
+        expectedDelivery: '納品予定日',
+        status: 'ステータス'
+      }
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '需要予測に基づき、予算内で発注を計画します',
+    budget: '予算',
+    budgetHint: 'スライダーで補充予算を設定します。需要が増加している品目が優先されます。',
+    selectedTotal: '選択合計',
+    remaining: '残額',
+    itemsSelected: '選択品目数',
+    recommendations: '推奨品目',
+    updating: '更新中...',
+    leadTimeDays: '{days}日',
+    overBudget: '選択合計が予算を{amount}超えています。発注するには数量を減らすか、品目の選択を解除してください。',
+    empty: '現在の予算内に収まる品目はありません。予算を増やすと推奨品目が表示されます。',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    loadError: '補充推奨の読み込みに失敗しました',
+    submitError: '発注に失敗しました',
+    table: {
+      select: '選択',
+      item: '品目',
+      trend: '傾向',
+      forecast: '予測需要',
+      unitCost: '単価',
+      quantity: '数量',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    success: {
+      title: '発注が完了しました',
+      orderNumber: '注文番号',
+      total: '合計',
+      leadTime: 'リードタイム',
+      expectedDelivery: '納品予定日',
+      viewInOrders: '注文一覧で確認'
     }
   },
 
@@ -206,7 +270,8 @@ export default {
     backordered: 'バックオーダー',
     inStock: '在庫あり',
     lowStock: '在庫僅少',
-    adequate: '適量'
+    adequate: '適量',
+    submitted: '発注済み'
   },
 
   // Trends
@@ -302,6 +367,30 @@ export default {
     dueDate: '期限',
     addTask: 'タスクを追加',
     noTasks: 'タスクがありません。上記からタスクを追加してください！'
+  },
+
+  purchaseOrder: {
+    createTitle: '発注書の作成',
+    viewTitle: '発注書',
+    createPO: '発注書作成',
+    viewPO: '発注書を表示',
+    shortage: '不足数',
+    supplier: '仕入先',
+    supplierPlaceholder: '例: Apex Components',
+    quantity: '数量',
+    unitCost: '単価',
+    expectedDelivery: '納品予定日',
+    notes: '備考',
+    notesPlaceholder: '任意',
+    total: '合計',
+    status: 'ステータス',
+    created: '作成日',
+    poNumber: '発注番号',
+    submit: '発注書を作成',
+    submitting: '作成中...',
+    createFailed: '発注書を作成できませんでした。',
+    loadFailed: '発注書を読み込めませんでした。',
+    units: '個'
   },
 
   // Language

@@ -6,8 +6,19 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
-    subtitle: 'Inventory Management System'
+    subtitle: 'Inventory Management System',
+    reports: 'Reports',
+    sections: {
+      overview: 'Overview',
+      operations: 'Operations',
+      analytics: 'Analytics'
+    },
+    collapse: 'Collapse sidebar',
+    expand: 'Expand sidebar',
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu'
   },
 
   // Dashboard
@@ -126,6 +137,59 @@ export default {
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
       actualDelivery: 'Actual Delivery'
+    },
+    submitted: {
+      title: 'Submitted Orders',
+      empty: 'No restock orders have been submitted yet.',
+      loadError: 'Failed to load submitted orders',
+      leadTimeDays: '{days} days',
+      table: {
+        orderNumber: 'Order Number',
+        items: 'Items',
+        totalCost: 'Total Cost',
+        submittedDate: 'Submitted',
+        leadTime: 'Lead Time',
+        expectedDelivery: 'Expected Delivery',
+        status: 'Status'
+      }
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan purchase orders from demand forecasts within a budget',
+    budget: 'Budget',
+    budgetHint: 'Drag to set the restocking budget. Items with increasing demand are prioritized.',
+    selectedTotal: 'Selected Total',
+    remaining: 'Remaining',
+    itemsSelected: 'Items Selected',
+    recommendations: 'Recommended Items',
+    updating: 'Updating...',
+    leadTimeDays: '{days} days',
+    overBudget: 'Selected total exceeds the budget by {amount}. Reduce quantities or deselect items to place the order.',
+    empty: 'No items fit within the current budget. Increase the budget to see recommendations.',
+    placeOrder: 'Place Order',
+    placing: 'Placing Order...',
+    loadError: 'Failed to load restocking recommendations',
+    submitError: 'Failed to place order',
+    table: {
+      select: 'Select',
+      item: 'Item',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      unitCost: 'Unit Cost',
+      quantity: 'Quantity',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    success: {
+      title: 'Order submitted',
+      orderNumber: 'Order Number',
+      total: 'Total',
+      leadTime: 'Lead Time',
+      expectedDelivery: 'Expected Delivery',
+      viewInOrders: 'View in Orders'
     }
   },
 
@@ -206,7 +270,8 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
   },
 
   // Trends
@@ -302,6 +367,30 @@ export default {
     dueDate: 'Due Date',
     addTask: 'Add Task',
     noTasks: 'No tasks yet. Add your first task above!'
+  },
+
+  purchaseOrder: {
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order',
+    createPO: 'Create PO',
+    viewPO: 'View PO',
+    shortage: 'Shortage',
+    supplier: 'Supplier',
+    supplierPlaceholder: 'e.g. Apex Components',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost',
+    expectedDelivery: 'Expected Delivery',
+    notes: 'Notes',
+    notesPlaceholder: 'Optional',
+    total: 'Total',
+    status: 'Status',
+    created: 'Created',
+    poNumber: 'PO Number',
+    submit: 'Create Purchase Order',
+    submitting: 'Creating...',
+    createFailed: 'Could not create the purchase order.',
+    loadFailed: 'Could not load the purchase order.',
+    units: 'units'
   },
 
   // Language
