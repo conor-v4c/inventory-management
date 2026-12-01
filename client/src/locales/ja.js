@@ -369,6 +369,30 @@ export default {
     noTasks: 'タスクがありません。上記からタスクを追加してください！'
   },
 
+  purchaseOrder: {
+    createTitle: '発注書の作成',
+    viewTitle: '発注書',
+    createPO: '発注書作成',
+    viewPO: '発注書を表示',
+    shortage: '不足数',
+    supplier: '仕入先',
+    supplierPlaceholder: '例: Apex Components',
+    quantity: '数量',
+    unitCost: '単価',
+    expectedDelivery: '納品予定日',
+    notes: '備考',
+    notesPlaceholder: '任意',
+    total: '合計',
+    status: 'ステータス',
+    created: '作成日',
+    poNumber: '発注番号',
+    submit: '発注書を作成',
+    submitting: '作成中...',
+    createFailed: '発注書を作成できませんでした。',
+    loadFailed: '発注書を読み込めませんでした。',
+    units: '個'
+  },
+
   // Language
   language: {
     english: 'English',

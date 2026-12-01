@@ -369,6 +369,30 @@ export default {
     noTasks: 'No tasks yet. Add your first task above!'
   },
 
+  purchaseOrder: {
+    createTitle: 'Create Purchase Order',
+    viewTitle: 'Purchase Order',
+    createPO: 'Create PO',
+    viewPO: 'View PO',
+    shortage: 'Shortage',
+    supplier: 'Supplier',
+    supplierPlaceholder: 'e.g. Apex Components',
+    quantity: 'Quantity',
+    unitCost: 'Unit Cost',
+    expectedDelivery: 'Expected Delivery',
+    notes: 'Notes',
+    notesPlaceholder: 'Optional',
+    total: 'Total',
+    status: 'Status',
+    created: 'Created',
+    poNumber: 'PO Number',
+    submit: 'Create Purchase Order',
+    submitting: 'Creating...',
+    createFailed: 'Could not create the purchase order.',
+    loadFailed: 'Could not load the purchase order.',
+    units: 'units'
+  },
+
   // Language
   language: {
     english: 'English',

@@ -100,7 +100,7 @@ export const api = {
   },
 
   async getPurchaseOrderByBacklogItem(backlogItemId) {
-    const response = await axios.get(`${API_BASE_URL}/purchase-orders/${backlogItemId}`)
+    const response = await axios.get(`${API_BASE_URL}/backlog/${backlogItemId}/purchase-order`)
     return response.data
   },
 
